@@ -1,0 +1,46 @@
+{
+  "model_provider": "minimax",
+  "api_key": "<redacted>",
+  "api_url": "https://api.minimaxi.com/v1/chat/completions",
+  "api_model": "MiniMax-M2.5",
+  "use_json_response_format": false,
+  "primary_classification": "Drug",
+  "enabled_drug_categories": [
+    "Small Molecule",
+    "ADC",
+    "Antibody",
+    "Peptide",
+    "Cell Therapy",
+    "Gene Editing"
+  ],
+  "preset_script_file": "/Users/klvaber/Library/Containers/com.tencent.xinWeChat/Data/Documents/xwechat_files/q448356435_4a1d/temp/drag/run - 副本(1).py",
+  "key_applicants": [
+    "company1",
+    "company2"
+  ],
+  "vip_companies": [
+    "company1",
+    "company2"
+  ],
+  "target_alias_map": {
+    "target1": [
+      "名字1",
+      "名字2",
+      "名字3"
+    ],
+    "target2": [
+      "名字1",
+      "名字2",
+      "名字3"
+    ]
+  },
+  "max_concurrent_scrapes": 3,
+  "max_api_concurrency": 50,
+  "batch_size": 20,
+  "enable_manual_review": true,
+  "enable_ai_secondary_review": true,
+  "browser_headless": true,
+  "last_source_file": "/Users/klvaber/Library/Containers/com.tencent.xinWeChat/Data/Documents/xwechat_files/q448356435_4a1d/msg/file/2026-03/source.xlsx",
+  "last_output_dir": "/Users/klvaber/Desktop/测试用",
+  "last_resume_state_file": ""
+}

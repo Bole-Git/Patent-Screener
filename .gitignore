@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+.pyinstaller/
+*.spec
+
+# IDE / editor
+.vscode/
+.idea/
+
+# Secrets / local config
+.env
+.env.*
+*.local
+current_app_settings*.json
